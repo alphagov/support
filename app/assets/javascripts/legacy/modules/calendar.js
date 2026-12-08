@@ -8,11 +8,11 @@
     this.start = function (element) {
       // Date format: https://jqueryui.com/datepicker/#date-formats
       // Min and max dates: https://jqueryui.com/datepicker/#min-max
-      var options = {
+      const options = {
         dateFormat: element.data('format') || 'd M yy'
       }
-      var maxDate = element.data('max-date')
-      var minDate = element.data('min-date')
+      const maxDate = element.data('max-date')
+      const minDate = element.data('min-date')
 
       if (typeof maxDate === 'number') {
         options.maxDate = maxDate
