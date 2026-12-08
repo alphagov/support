@@ -23,5 +23,8 @@
     "stylelint": "^17.16.0",
     "stylelint-config-gds": "^3.0.0"
   },
+  "resolutions": {
+    "glob": "^14.0.6"
+  },
   "packageManager": "yarn@4.2.2"
 }
