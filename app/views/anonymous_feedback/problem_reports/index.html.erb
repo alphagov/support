@@ -82,9 +82,9 @@
 <script>
   $(document).ready(function() {
       $('#mark-all-spam').click(function() {
-          var c = this.checked;
+          const checked = this.checked;
 
-          $('#review-spam-results .mark-as-spam-checkbox :checkbox').prop('checked', c);
+          $('#review-spam-results .mark-as-spam-checkbox :checkbox').prop('checked', checked);
       });
   });
 </script>
