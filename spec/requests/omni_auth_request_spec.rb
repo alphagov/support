@@ -23,7 +23,7 @@ RSpec.describe "Starting sign-in via /auth/gds", type: :request do
 
     expect(response).to have_http_status(:redirect)
     expect(response.location).to include("/oauth/authorize")
-    expect(request.session["omniauth.origin"]).to eq(referer)
+    expect(request.referer).to eq(referer)
   end
 
   it "still redirects to signon with an oversized Referer header but removes the latter" do
@@ -31,6 +31,6 @@ RSpec.describe "Starting sign-in via /auth/gds", type: :request do
 
     expect(response).to have_http_status(:redirect)
     expect(response.location).to include("/oauth/authorize")
-    expect(request.session["omniauth.origin"]).to be_nil
+    expect(request.referer).to be_nil
   end
 end
