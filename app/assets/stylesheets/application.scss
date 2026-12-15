@@ -1,6 +1,9 @@
-$govuk-page-width: 1140px;
-
-@import "govuk_publishing_components/all-components";
+@use "govuk_publishing_components/base" as * with (
+  $govuk-page-width: 1140px
+);
+@use "govuk_publishing_components/core";
+@use "govuk_publishing_components/lib";
+@use "govuk_publishing_components/all-components";
 
 .app-support-form-list__item {
   border-top: 1px solid $govuk-border-colour;
