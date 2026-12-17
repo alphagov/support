@@ -25,21 +25,24 @@
 
 <%= render "govuk_publishing_components/components/input", {
   label: { text: "User's name (required)" },
-  name: "support_requests_change_existing_user_request[name]",
+  name: name_for(f, %w[name]),
+  id: "name",
   width: 20,
   error_items: errors_for(@request.errors, :name)
 } %>
 
 <%= render "govuk_publishing_components/components/input", {
   label: { text: "User's email (required)" },
-  name: "support_requests_change_existing_user_request[email]",
+  name: name_for(f, %w[email]),
+  id: "email",
   width: 20,
   error_items: errors_for(@request.errors, :email)
 } %>
 
 <%= render "govuk_publishing_components/components/textarea", {
   label: { text: "What do you want to change? (required)" },
-  name: "support_requests_change_existing_user_request[additional_comments]",
+  name: name_for(f, %w[additional_comments]),
+  textarea_id: "additional_comments",
   error_items: errors_for(@request.errors, :additional_comments)
 } %>
 

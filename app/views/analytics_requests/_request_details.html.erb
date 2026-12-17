@@ -1,9 +1,3 @@
-<% if @request.errors[:base].present? %>
-  <%= render "govuk_publishing_components/components/error_alert", {
-    message: @request.errors[:base].first
-  } %>
-<% end %>
-
 <%= render "govuk_publishing_components/components/inset_text", {
   text: "Only department/organisation Analytics Single Point of Contact (SPOC) can request access."
 } %>

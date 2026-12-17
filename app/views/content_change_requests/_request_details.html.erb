@@ -17,6 +17,7 @@
   },
   hint: "Clearly summarise what needs to change - for example, ‘Update phone numbers in Universal Credit guide’ or ‘Create a start page for clean air zones’.",
   name: name_for(f, %w[title]),
+  id: "title",
   value: f.object.title,
   error_items: errors_for(@request.errors, :title)
 } %>
@@ -24,7 +25,8 @@
 <%= render "govuk_publishing_components/components/select", {
   label: "What’s the reason for the request? (required)",
   hint: "If none of the options below are appropriate, please select other.",
-  id: name_for(f, %w[reason_for_change]),
+  name: name_for(f, %w[reason_for_change]),
+  id: "reason_for_change",
   options: [{ text: "", value: "" }] + f.object.reason_for_change_options.map do |option|
     {
       text: option,
@@ -38,7 +40,8 @@
 <%= render "govuk_publishing_components/components/select", {
   label: "What’s the subject area? (required)",
   hint: "If your request covers multiple subject areas, choose the one you think most relevant.",
-  id: name_for(f, %w[subject_area]),
+  name: name_for(f, %w[subject_area]),
+  id: "subject_area",
   options: [{ text: "", value: "" }] + f.object.subject_area_options.map do |option|
     {
       text: option,
@@ -55,6 +58,7 @@
   },
   hint: "List URLs, one per line. Include any Welsh URLs where translations are needed.",
   name: name_for(f, %w[url]),
+  textarea_id: "url",
   value: f.object.url,
   error_items: errors_for(@request.errors, :url)
 } %>
@@ -76,6 +80,7 @@
     <p>If you send us wording, we might not use it. If we do, we’ll need to put it in GOV.UK style.</p>'
   ),
   name: name_for(f, %w[details_of_change]),
+  id: "details_of_change",
   value: f.object.details_of_change,
   error_items: errors_for(@request.errors, :details_of_change)
 } %>

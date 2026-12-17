@@ -9,6 +9,7 @@
     heading: "Your feedback is about (required)",
     heading_level: 0,
     name: name_for(f, %w[feedback_type]),
+    id: "feedback_type",
     items: f.object.feedback_type_options.map do |text, value|
       {
         text: text,
@@ -22,6 +23,7 @@
   <%= render "govuk_publishing_components/components/textarea", {
     label: { text: "Tell us a bit more (required)" },
     name: name_for(f, %w[feedback_details]),
+    id: "feedback_details",
     value: f.object.feedback_details,
     rows: 6,
     error_items: errors_for(@request.errors, :feedback_details)
@@ -31,6 +33,7 @@
     label: { text: "What's the impact on your work if we don't do anything about it? (required)" },
     hint: "This information will help us prioritise changes and future work.",
     name: name_for(f, %w[impact_on_work]),
+    id: "impact_on_work",
     value: f.object.impact_on_work,
     rows: 6,
     error_items: errors_for(@request.errors, :impact_on_work)
