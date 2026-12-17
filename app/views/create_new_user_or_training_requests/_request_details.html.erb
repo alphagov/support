@@ -3,6 +3,7 @@
 <%= render "govuk_publishing_components/components/input", {
   label: { text: "User's name (required)" },
   name: name_for(f, %w[name]),
+  id: "name",
   width: 20,
   error_items: errors_for(@request.errors, :name)
 } %>
@@ -11,13 +12,14 @@
   label: { text: "User's email (required)" },
   hint: "The user will be copied into this request.",
   name: name_for(f, %w[email]),
+  id: "email",
   width: 20,
   error_items: errors_for(@request.errors, :email)
 } %>
 
 <%= render "govuk_publishing_components/components/select", {
   label: "User's organisation",
-  id: name_for(f, %w[organisation]),
+  name: name_for(f, %w[organisation]),
   options: organisation_options.unshift("").map do |value|
     {
       text: value,
@@ -32,6 +34,7 @@
   heading: "Are they a new or existing user? (required)",
   heading_level: 0,
   name: name_for(f, %w[new_or_existing_user]),
+  id: "new_or_existing_user",
   items: f.object.new_or_existing_user_options.map do |value, text|
     {
       value: value,
@@ -58,6 +61,7 @@
   heading: "Does the user require any training? (required)",
   heading_level: 0,
   name: name_for(f, %w[whitehall_training]),
+  id: "whitehall_training",
   items: f.object.whitehall_training_options.map do |value, text|
     {
       value: value,
@@ -73,6 +77,7 @@
   heading: "Does this user need access to any other publishing applications? (required)",
   heading_level: 0,
   name: name_for(f, %w[access_to_other_publishing_apps]),
+  id: "access_to_other_publishing_apps",
   items: f.object.access_to_other_publishing_apps_options.map do |value, text|
     {
       value: value,

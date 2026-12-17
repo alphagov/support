@@ -10,6 +10,7 @@
   label: { text: "What search queries are not working well? (required)" },
   hint: "Include the exact words users type into search. You can include more than one query (for example: universal credit payment, UC payment).",
   name: name_for(f, %w[search_query]),
+  textarea_id: "search_query",
   value: f.object.search_query,
   rows: 6,
   error_items: errors_for(@request.errors, :search_query)
@@ -18,6 +19,7 @@
 <%= render "govuk_publishing_components/components/textarea", {
   label: { text: "What is the problem with the search results? (required)" },
   name: name_for(f, %w[results_problem]),
+  textarea_id: "results_problem",
   value: f.object.results_problem,
   rows: 6,
   error_items: errors_for(@request.errors, :results_problem)
@@ -44,6 +46,7 @@
   heading: "Is there evidence that users are searching for these queries? (required)",
   heading_level: 0,
   name: name_for(f, %w[evidence_availability]),
+  id: "evidence_availability",
   items: f.object.evidence_availability_options.map do |text, value|
     {
       value: value,

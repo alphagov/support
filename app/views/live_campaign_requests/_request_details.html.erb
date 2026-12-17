@@ -9,6 +9,7 @@
     <%= render "govuk_publishing_components/components/input", {
       label: { text: "Campaign title (required)" },
       name: name_for(r, %w[title]),
+      id: "title",
       value: r.object.title,
       width: 20,
       error_items: errors_for(r.object.errors, :title)
@@ -17,6 +18,7 @@
     <%= render "govuk_publishing_components/components/input", {
       label: { text: "Campaign URL (required)" },
       name: name_for(r, %w[proposed_url]),
+      id: "proposed_url",
       value: r.object.proposed_url,
       width: 20,
       error_items: errors_for(r.object.errors, :proposed_url)
@@ -25,6 +27,7 @@
     <%= render "govuk_publishing_components/components/textarea", {
       label: { text: "Details of requested support (required)" },
       name: name_for(r, %w[description]),
+      textarea_id: "description",
       value: r.object.description,
       rows: 6,
       error_items: errors_for(r.object.errors, :description)

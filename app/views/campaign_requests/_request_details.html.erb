@@ -95,6 +95,7 @@
         text: "Name of the Head of Digital Communications who signed off the campaign website application (required)"
       },
       name: name_for(r, %w[signed_campaign]),
+      id: "signed_campaign",
       value: r.object.signed_campaign,
       width: 20,
       error_items: errors_for(r.object.errors, :signed_campaign)
@@ -201,6 +202,7 @@
       },
       hint: "Every 6 months after your site goes live you will be required to provide performance data for the site based on your digital KPIs.",
       name: name_for(r, %w[performance_review_contact_email]),
+      id: "performance_review_contact_email",
       value: r.object.performance_review_contact_email,
       width: 20,
       error_items: errors_for(r.object.errors, :performance_review_contact_email)
@@ -211,6 +213,7 @@
         text: "Which of the current Government Communications Plan priority themes does this campaign website support and how? (required)"
       },
       name: name_for(r, %w[government_theme]),
+      id: "government_theme",
       value: r.object.government_theme,
       rows: 6,
       error_items: errors_for(r.object.errors, :government_theme)
@@ -220,6 +223,7 @@
       label: { text: "Site title (required)" },
       hint: "The short campaign title, as appears in (for example) Google Search. 2-3 words.",
       name: name_for(r, %w[site_title]),
+      id: "site_title",
       value: r.object.site_title,
       width: 20,
       error_items: errors_for(r.object.errors, :site_title)
@@ -229,6 +233,7 @@
       label: { text: "Site tagline (required)" },
       hint: "Explain what this site is about, as appears in (for example) Google Search. Maximum 7-8 words.",
       name: name_for(r, %w[site_tagline]),
+      id: "site_tagline",
       value: r.object.site_tagline,
       width: 20,
       error_items: errors_for(r.object.errors, :site_tagline)
@@ -238,6 +243,7 @@
       label: { text: "Site metadescription (appears in search results) (required)" },
       hint: "Approx 20-30 words, as appears in (for example) Google Search.",
       name: name_for(r, %w[site_metadescription]),
+      textarea_id: "site_metadescription",
       value: r.object.site_metadescription,
       rows: 6,
       error_items: errors_for(r.object.errors, :site_metadescription)
@@ -246,6 +252,7 @@
     <%= render "govuk_publishing_components/components/textarea", {
       label: { text: "Campaign description (required)" },
       name: name_for(r, %w[description]),
+      textarea_id: "description",
       value: r.object.description,
       rows: 6,
       error_items: errors_for(r.object.errors, :description)
@@ -254,6 +261,7 @@
     <%= render "govuk_publishing_components/components/textarea", {
       label: { text: "Call to action (required)" },
       name: name_for(r, %w[call_to_action]),
+      textarea_id: "call_to_action",
       value: r.object.call_to_action,
       rows: 6,
       error_items: errors_for(r.object.errors, :call_to_action)
@@ -263,6 +271,7 @@
       label: { text: "Proposed URL (required)" },
       hint: "In the form of xxxxx.campaign.gov.uk.",
       name: name_for(r, %w[proposed_url]),
+      id: "proposed_url",
       value: r.object.proposed_url,
       width: 20,
       error_items: errors_for(r.object.errors, :proposed_url)
@@ -271,6 +280,7 @@
     <%= render "govuk_publishing_components/components/input", {
       label: { text: "Site build budget / costs (and overall campaign cost, if applicable) (required)" },
       name: name_for(r, %w[cost_of_campaign]),
+      id: "cost_of_campaign",
       value: r.object.cost_of_campaign,
       width: 20,
       error_items: errors_for(r.object.errors, :cost_of_campaign)
@@ -300,6 +310,7 @@
 <%= render "govuk_publishing_components/components/textarea", {
   label: { text: "Additional comments (required)" },
   name: name_for(f, %w[additional_comments]),
+  textarea_id: "additional_comments",
   value: f.object.additional_comments,
   rows: 6,
   error_items: errors_for(@request.errors, :additional_comments)
