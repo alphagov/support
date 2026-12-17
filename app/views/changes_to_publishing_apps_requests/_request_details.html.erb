@@ -18,6 +18,7 @@
       text: "What is the product request or technical advice you need? (required)"
     },
     name: name_for(f, %w[user_need]),
+    textarea_id: "user_need",
     value: f.object.user_need,
     rows: 6,
     error_items: errors_for(@request.errors, :user_need)

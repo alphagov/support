@@ -3,6 +3,7 @@
 <%= render "govuk_publishing_components/components/input", {
   label: { text: "Name of topic you'd like changed (required)" },
   name: name_for(f, %w[title]),
+  id: "title",
   value: f.object.title,
   error_items: errors_for(@request.errors, :title)
 } %>
@@ -11,6 +12,7 @@
   heading: "What would you like to change? (required)",
   heading_level: 0,
   name: name_for(f, %w[type_of_change]),
+  id: "type_of_change",
   items: f.object.type_of_change_options.map do |text, value|
     {
       text: text,
@@ -24,6 +26,7 @@
 <%= render "govuk_publishing_components/components/textarea", {
   label: { text: "Please give details of how you'd like the topic changed (required)" },
   name: name_for(f, %w[details]),
+  id: "details",
   value: f.object.details,
   rows: 6,
   error_items: errors_for(@request.errors, :details)
@@ -32,6 +35,7 @@
 <%= render "govuk_publishing_components/components/textarea", {
   label: { text: "Why do you think this change is needed? Please provide any evidence you have (required)" },
   name: name_for(f, %w[reasons]),
+  id: "reasons",
   value: f.object.reasons,
   rows: 6,
   error_items: errors_for(@request.errors, :reasons)

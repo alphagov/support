@@ -104,7 +104,7 @@ private
 
     fill_in "Whitehall or Content Publisher URL of the page to be unpublished", with: details[:url]
 
-    within "#unpublish-reason" do
+    within "#reason_for_unpublishing" do
       choose details[:reason]
     end
 
