@@ -16,6 +16,7 @@
 <%= render "govuk_publishing_components/components/textarea", {
   label: { text: "Details (required)" },
   name: name_for(f, %w[details]),
+  textarea_id: "details",
   value: f.object.details,
   error_items: errors_for(@request.errors, :details)
 } %>

@@ -1,5 +1,8 @@
 <%= content_for :page_title, @request.class.label %>
 <%= content_for :header, @request.class.label %>
+<% content_for(:error_summary) do %>
+  <%= render "shared/error_summary" %>
+<% end %>
 
 <% breadcrumb :request, @request %>
 

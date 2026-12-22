@@ -5,6 +5,7 @@
     heading: "What isn't working properly? (required)",
     heading_level: 0,
     name: name_for(f, %w[fault_context]),
+    id: "fault_context",
     items: f.object.fault_context_options.map do |text, value|
       {
         id: "#{f.object_name}_fault_context_#{value}",
@@ -23,6 +24,7 @@
   },
   hint: "E.g. the whole thing, a specific feature or specific URLs.",
   name: name_for(f, %w[fault_specifics]),
+  textarea_id: "fault_specifics",
   value: f.object.fault_specifics,
   rows: 6,
   error_items: errors_for(@request.errors, :fault_specifics)
@@ -33,6 +35,7 @@
     text: "What were you trying to do? (required)"
   },
   name: name_for(f, %w[actions_leading_to_problem]),
+  textarea_id: "actions_leading_to_problem",
   value: f.object.actions_leading_to_problem,
   rows: 6,
   error_items: errors_for(@request.errors, :actions_leading_to_problem)
@@ -43,6 +46,7 @@
     text: "What happened? (required)"
   },
   name: name_for(f, %w[what_happened]),
+  textarea_id: "what_happened",
   value: f.object.what_happened,
   rows: 6,
   error_items: errors_for(@request.errors, :what_happened)
@@ -53,6 +57,7 @@
     text: "What should have happened? (required)"
   },
   name: name_for(f, %w[what_should_have_happened]),
+  textarea_id: "what_should_have_happened",
   value: f.object.what_should_have_happened,
   rows: 6,
   error_items: errors_for(@request.errors, :what_should_have_happened)

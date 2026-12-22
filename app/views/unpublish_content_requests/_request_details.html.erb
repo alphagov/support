@@ -8,6 +8,7 @@
   },
   hint: "You can specify more than one URL, as long as it's clear where each URL should be redirected.",
   name: name_for(f, %w[urls]),
+  textarea_id: "urls",
   value: f.object.urls,
   rows: 6,
   error_items: errors_for(@request.errors, :urls)
@@ -18,10 +19,10 @@
 } %>
 
 <%= render "govuk_publishing_components/components/radio", {
-  id: "unpublish-reason",
   heading: "What is the reason for unpublishing? (required)",
   heading_level: 0,
   name: name_for(f, %w[reason_for_unpublishing]),
+  id: "reason_for_unpublishing",
   items: f.object.reason_for_unpublishing_options.map do |text, value|
     {
       value: value,
